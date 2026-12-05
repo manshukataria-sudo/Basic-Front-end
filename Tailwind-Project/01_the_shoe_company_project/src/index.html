@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,18 +7,20 @@
     <link rel="stylesheet" href="output.css" />
   </head>
   <body class="bg-black text-white">
-    <header class="px-10 text-white flex justify-between items-center">
+    <header
+      class="backdrop-blur-sm px-10 text-white flex justify-between items-center fixed w-full max-w-[2000px] left-[50%] translate-x-[-50%] bg-black/30"
+    >
       <a class="m-2" href="#">
         <img
           src="./assets/8395c9d468c5a1ccc8ca330987738f866e9e96b3.png"
-          class="w-32"
+          class="w-24 sm:w-32"
           alt="Logo.png"
         />
         <p class="text-sm -mt-6">The Shoe Company</p>
       </a>
 
       <nav
-        class="hidden md:block space-x-4 lg:space-x-10 font-semibold lg:text-xl"
+        class="hidden md:block space-x-4 lg:space-x-10 font-semibold lg:text-2xl"
       >
         <a href="#">Home</a>
         <a href="#how-it-works">How it works?</a>
@@ -29,19 +31,66 @@
 
       <button class="block md:hidden text-4xl">☰</button>
     </header>
-    <section id="hero" class="flex items-center justify-evenly p-16">
-      <h1 class="text-8xl font-semibold leading-28">
-        THE <br />
-        SHOE <br />
-        COMPANY
-      </h1>
 
-      <div>
+    <section
+      id="hero"
+      class="bg-cover bg-[url(./assets//background-road-share1.png)] md:bg-contain bg-no-repeat bg-right section-container"
+    >
+      <div class="md:flex items-center justify-evenly p-16">
+        <h1 class="text-4xl sm:text-7xl xl:text-8xl font-semibold pt-20">
+          THE <br />
+          SHOE <br />
+          COMPANY
+        </h1>
+
+        <div>
+          <img
+            class="max-w-189 w-full md:pt-36"
+            src="./assets//the-white-shoe-hero-image 1.png"
+            alt="The Brand's Shoe"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section-container">
+      <h2 class="text-5xl font-semibold text-center max-w-2xl mx-auto mt-24">
+        Have they finally made the perfect workout shoe?
+      </h2>
+
+      <div class="max-w-3xl mx-auto 2xl:pt-30 relative pt-80 w-full">
         <img
-          class="w-189"
-          src="./assets//the-white-shoe-hero-image 1.png"
-          alt="The Brand's Shoe"
+          class="w-[90%] 2xl:max-w-189 2xl:w-full 2xl:rotate-0 rotate-6"
+          src="./assets//how-it-works-image 1.png"
+          alt="shoe"
         />
+
+        <div class="max-w-56 top-40 2xl:max-w-xs absolute 2xl:top-24 2xl:-translate-x-full -translate-x-26">
+          <h3 class="text-3xl font-semibold">THE HEEL</h3>
+          <p class="text-xl">
+            The heel is well-built, has appropriate elevation and is not too
+            rigid.
+          </p>
+          <img src="./assets/arrow-1 1.png" class="mr-auto 2xl:ml-auto 2xl:rotate-0 rotate-45" alt="" />
+        </div>
+
+        <div class="max-w-56 2xl:max-w-xs absolute 2xl:-right-60 top-24 -right-20 translate-y-16 2xl:translate-0">
+          <img src="./assets/arrow-2 1.png" class="2xl:-ml-30 2xl:rotate-0 rotate-135 -ml-50 2xl:translate-y-0 translate-y-40" alt="" />
+          <h3 class="text-3xl font-semibold 2xl:-mt-20 -mt-50 2xl:translate-x-0 -translate-x-24">THE FRONT</h3>
+          <p class="text-xl 2xl:translate-x-0 -translate-x-24">
+            The front is comfortable and adjusts well to the shape of your foot.
+          </p>
+        </div>
+
+        <div class="max-w-xs absolute -bottom-30">
+          <img src="./assets/arrow-3 1.png" class="ml-auto" alt="" />
+          <h3 class="text-3xl font-semibold">TRACTION</h3>
+          <p class="text-xl">
+            The shoe has good traction and doesn't slip easily.
+          </p>
+        </div>
+
+
       </div>
     </section>
   </body>
