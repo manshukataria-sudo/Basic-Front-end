@@ -8,7 +8,7 @@
   </head>
   <body class="bg-black text-white">
     <header
-      class="backdrop-blur-sm px-10 text-white flex justify-between items-center fixed w-full max-w-[2000px] left-[50%] translate-x-[-50%] bg-black/30"
+      class="z-10 backdrop-blur-sm px-10 text-white flex justify-between items-center fixed w-full max-w-[2000px] left-[50%] translate-x-[-50%] bg-black/30"
     >
       <a class="m-2" href="#">
         <img
@@ -53,45 +53,185 @@
       </div>
     </section>
 
-    <section id="how-it-works" class="section-container">
+    <section id="how-it-works" class="section-container scroll-mt-40">
       <h2 class="text-5xl font-semibold text-center max-w-2xl mx-auto mt-24">
         Have they finally made the perfect workout shoe?
       </h2>
 
       <div class="max-w-3xl mx-auto 2xl:pt-30 relative pt-80 w-full">
         <img
-          class="w-[90%] 2xl:max-w-189 2xl:w-full 2xl:rotate-0 rotate-6"
+          class="w-xl lg:w-[90%] 2xl:max-w-189 2xl:w-full 2xl:rotate-0 rotate-6"
           src="./assets//how-it-works-image 1.png"
           alt="shoe"
         />
 
-        <div class="max-w-56 top-40 2xl:max-w-xs absolute 2xl:top-24 2xl:-translate-x-full -translate-x-26">
-          <h3 class="text-3xl font-semibold">THE HEEL</h3>
-          <p class="text-xl">
+        <div
+          class="max-w-56 top-40 2xl:max-w-xs absolute 2xl:top-24 2xl:-translate-x-full lg:-translate-x-26"
+        >
+          <h3 class="text-lg lg:text-3xl font-semibold">THE HEEL</h3>
+          <p class="lg:text-xl">
             The heel is well-built, has appropriate elevation and is not too
             rigid.
           </p>
-          <img src="./assets/arrow-1 1.png" class="mr-auto 2xl:ml-auto 2xl:rotate-0 rotate-45" alt="" />
+          <img
+            src="./assets/arrow-1 1.png"
+            class="w-36 lg:w-auto rotate-60 mr-auto 2xl:ml-auto 2xl:rotate-0 lg:rotate-45"
+            alt=""
+          />
         </div>
 
-        <div class="max-w-56 2xl:max-w-xs absolute 2xl:-right-60 top-24 -right-20 translate-y-16 2xl:translate-0">
-          <img src="./assets/arrow-2 1.png" class="2xl:-ml-30 2xl:rotate-0 rotate-135 -ml-50 2xl:translate-y-0 translate-y-40" alt="" />
-          <h3 class="text-3xl font-semibold 2xl:-mt-20 -mt-50 2xl:translate-x-0 -translate-x-24">THE FRONT</h3>
-          <p class="text-xl 2xl:translate-x-0 -translate-x-24">
+        <div
+          class="max-w-56 2xl:max-w-xs absolute 2xl:-right-60 top-24 -right-20 translate-y-16 2xl:translate-0"
+        >
+          <img
+            src="./assets/arrow-2 1.png"
+            class="w-36 lg:w-auto 2xl:-ml-30 2xl:rotate-0 rotate-135 -ml-50 2xl:translate-y-0 translate-y-40"
+            alt=""
+          />
+          <h3
+            class="lg:transform-y-0 text-lg lg:text-3xl font-semibold 2xl:-mt-20 -mt-50 2xl:translate-x-0 -translate-x-24"
+          >
+            THE FRONT
+          </h3>
+          <p class="lg:text-xl 2xl:translate-x-0 -translate-x-24">
             The front is comfortable and adjusts well to the shape of your foot.
           </p>
         </div>
 
         <div class="max-w-xs absolute -bottom-30">
-          <img src="./assets/arrow-3 1.png" class="ml-auto" alt="" />
-          <h3 class="text-3xl font-semibold">TRACTION</h3>
-          <p class="text-xl">
+          <img
+            src="./assets/arrow-3 1.png"
+            class="w-36 lg:w-auto ml-auto"
+            alt=""
+          />
+          <h3 class="text-lg lg:text-3xl font-semibold">TRACTION</h3>
+          <p class="lg:text-xl">
             The shoe has good traction and doesn't slip easily.
           </p>
         </div>
-
-
       </div>
     </section>
+
+    <section
+      id="about"
+      class="section-container mt-56 flex lg:flex-row lg:space-x-14 p-10 flex-col items-center scroll-mt-40"
+    >
+      <h2 class="m-16 font-extrabold text-3xl lg:hidden block">About Us!</h2>
+      <div
+        class="bg-[url(./assets/about-us-background1.png)] bg-no-repeat lg:w-full lg:self-center"
+      >
+        <img src="./assets//about-shoe-company 1.png" class="h-" alt="" />
+      </div>
+      <div class="space-y-8 max-w-3xl lg:w-full">
+        <h2 class="font-extrabold text-6xl hidden lg:block">About Us!</h2>
+        <p class="text-xl lg:text-2xl pt-8">
+          For each one of those shoe sweethearts out there, THE SHOE COMPANY
+          offer the one-stop goal to pick the correct match of footwear.
+        </p>
+        <p class="text-xl lg:text-2xl">
+          Gone are the days when you needed to go from store to store to locate
+          the correct style and size for yourself.
+        </p>
+        <p class="text-xl lg:text-2xl">
+          At THE SHOE COMPANY, you can locate a vast accumulation of dashing
+          footwear in all sizes and styles, all inside a couple of snaps.
+        </p>
+        <p class="text-xl lg:text-2xl">
+          Simple right? Not just we are here to spare your time, we are putting
+          forth you the most dazzling footwear alternatives from all the
+          first-rate brands like DAVINCHI, PRINCESS, and SIGNATURE. At
+          ‘Organization Name’, we offer men, ladies, and child’s shoes perfect
+          for any and each event.
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="testimonials"
+      class="section-container pt-28 mt-4 bg-[url(./assets/testimonial-background.png)]"
+    >
+      <h2
+        class="leading-18 text-5xl lg:text-7xl font-semibold text-center lg:leading-24 lg:mb-36 mb-24"
+      >
+        What People are saying about <br />
+        THE SHOE COMPANY ?
+      </h2>
+
+      <div
+        class="flex lg:justify-evenly gap-8 max-w-8xl mx-auto lg:flex-row flex-col lg:space-y-0 items-center"
+      >
+        <div class="w-80 text-center text-xl">
+          <img class="w-full mb-7" src="./assets/person1.png" alt="" />
+          <p>
+            “Looking for shoes that are built just for you? THE SHOE COMPANY is
+            the way to go. Love the design and build quality.”
+          </p>
+        </div>
+        <div class="w-80 text-center text-xl">
+          <img class="w-full mb-7" src="./assets/person2.png" alt="" />
+          <p>
+            ““I love the shoes, the quality, and everyting. They are worth the
+            investment!””
+          </p>
+        </div>
+        <div class="w-80 text-center text-xl">
+          <img class="w-full mb-7" src="./assets/person3.png" alt="" />
+          <p>
+            ““They make the best and forever lasting shoes. Superb fit and
+            confort is literally the next level. Much recommended!””
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="contact"
+      class="section-container flex items-center justify-evenly p-16 lg:flex-row flex-col scroll-mt-36"
+    >
+      <div class="mb-10">
+        <h2 class="text-6xl font-semibold">Contact Us</h2>
+
+        <p class="text-xl max-w-xs my-9">
+          THE SHOE COMPANY, <br />
+          Dallas, Texas, USA <br />
+          +1 5590 1120 9910
+        </p>
+
+        <div class="flex space-x-4">
+          <a href=""> <img src="./assets/facebook.svg" alt="" /></a>
+          <a href=""> <img src="./assets/instagram.svg" alt="" /></a>
+          <a href=""> <img src="./assets/twitch.svg" alt="" /></a>
+          <a href=""> <img src="./assets/youtube.svg" alt="" /></a>
+        </div>
+      </div>
+
+      <div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d138330.35216538157!2d-96.94803981953066!3d32.763480234930825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864c19f77b45974b%3A0xb9ec9ba4f647678f!2sDallas%2C%20TX%2C%20USA!5e0!3m2!1sen!2sin!4v1796457430009!5m2!1sen!2sin"
+          height="850"
+          width="800"
+          max-width="800"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+      </div>
+    </section>
+
+    <footer>
+      <div class="flex items-center justify-center">
+        <a class="m-2" href="#">
+          <img
+            src="./assets/8395c9d468c5a1ccc8ca330987738f866e9e96b3.png"
+            class="w-16"
+            alt="Logo.png"
+          
+          />
+          <p class="text-[8px] -mt-4">The Shoe Company</p>
+        </a>
+        <p class="text-center text-xs font-semibold">Made with 💖 by Manshu</p>
+      </div>
+    </footer>
   </body>
 </html>
