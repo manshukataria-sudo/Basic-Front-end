@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1280px;
+  align-items: center;
+  padding: 20px;
+  padding-inline: 60px;
+  margin-inline: auto;
+  height: 72px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 60px;
+}
+
+.header-link {
+  color: black;
+  text-decoration: none;
+  font-width: 800;
+}
+
+#login-button {
+  margin: 8px;
+  padding: 8px;
+  color: white;
+  background-color: red;
+  border: none;
+  font-size: 16px;
+}
+
+.hero-div {
+  display: flex;
+  max-width: 1280px;
+  padding-inline: 60px;
+  margin-inline: auto;
+  align-items: center;
+  min-height: 88vh;
+  justify-content: space-between;
+}
+
+.hero-tag-line {
+  font-size: 100px;
+  font-weight: 800;
+  line-height: 120px;
+}
+
+.description {
+  margin-bottom: 56px;
+  font-weight: 600;
+  color: gray;
+}
+
+.hero-div button {
+  margin-inline: 8px;
+  padding: 8px;
+  color: white;
+  background-color: red;
+  border: none;
+  font-size: 16px;
+}
+
+.hero-div img {
+  margin: 16px;
+}
+
+.pointer{
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}

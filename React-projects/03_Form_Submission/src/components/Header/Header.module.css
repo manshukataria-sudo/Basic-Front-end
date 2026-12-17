@@ -1,0 +1,15 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-inline: 60px;
+  align-items: center;
+  margin-inline: auto;
+}
+
+.nav_links {
+  margin-inline: 16px;
+  text-decoration: none;
+  color: gray;
+  font-size: 18px;
+  font-weight: 600;
+}

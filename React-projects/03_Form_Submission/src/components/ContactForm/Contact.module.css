@@ -1,0 +1,46 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 48px;
+}
+
+.form_div {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 600px;
+}
+.top_btn {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.formHeader {
+  padding: 18px 10px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.hero form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero form input {
+  height: 36px;
+  padding: 4px;
+}
+
+.inputControl{
+    display: flex;
+    flex-direction: column;
+
+}

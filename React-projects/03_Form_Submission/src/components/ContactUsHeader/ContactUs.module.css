@@ -1,0 +1,14 @@
+.contactUs{
+    margin-top: 36px;
+}
+
+.contactUs h1{
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.contactUs p{
+    font-weight: 500;
+    color: gray;
+}
